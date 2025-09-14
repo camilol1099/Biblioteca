@@ -1,0 +1,6 @@
+1;camilo;09/05/2001 12:00:00 a. m.;harry potter;
+1;camiilo;01/05/2006 12:00:00 a. m.;harry potter;
+2;santi;06/10/2008 12:00:00 a. m.;anime;
+1;ANDREA;05/11/2006 12:00:00 a. m.;JUGAR;
+1;VAIRON;09/08/2008 12:00:00 a. m.;KIKO;
+1;juan;01/09/2006 12:00:00 a. m.;lopes;

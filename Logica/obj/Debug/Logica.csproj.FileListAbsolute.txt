@@ -1,0 +1,11 @@
+C:\Users\camil\source\repos\Biblioteca\Logica\bin\Debug\Logica.dll
+C:\Users\camil\source\repos\Biblioteca\Logica\bin\Debug\Logica.pdb
+C:\Users\camil\source\repos\Biblioteca\Logica\bin\Debug\Entity.dll
+C:\Users\camil\source\repos\Biblioteca\Logica\bin\Debug\Entity.pdb
+C:\Users\camil\source\repos\Biblioteca\Logica\obj\Debug\Logica.csproj.AssemblyReference.cache
+C:\Users\camil\source\repos\Biblioteca\Logica\obj\Debug\Logica.csproj.CoreCompileInputs.cache
+C:\Users\camil\source\repos\Biblioteca\Logica\obj\Debug\Logica.csproj.Up2Date
+C:\Users\camil\source\repos\Biblioteca\Logica\obj\Debug\Logica.dll
+C:\Users\camil\source\repos\Biblioteca\Logica\obj\Debug\Logica.pdb
+C:\Users\camil\source\repos\Biblioteca\Logica\bin\Debug\Datos.dll
+C:\Users\camil\source\repos\Biblioteca\Logica\bin\Debug\Datos.pdb

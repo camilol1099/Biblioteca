@@ -1,0 +1,6 @@
+C:\Users\camil\source\repos\Biblioteca\Entity\bin\Debug\Entity.dll
+C:\Users\camil\source\repos\Biblioteca\Entity\bin\Debug\Entity.pdb
+C:\Users\camil\source\repos\Biblioteca\Entity\obj\Debug\Entity.csproj.AssemblyReference.cache
+C:\Users\camil\source\repos\Biblioteca\Entity\obj\Debug\Entity.csproj.CoreCompileInputs.cache
+C:\Users\camil\source\repos\Biblioteca\Entity\obj\Debug\Entity.dll
+C:\Users\camil\source\repos\Biblioteca\Entity\obj\Debug\Entity.pdb

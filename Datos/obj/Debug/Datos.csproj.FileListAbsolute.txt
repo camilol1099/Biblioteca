@@ -1,0 +1,9 @@
+C:\Users\camil\source\repos\Biblioteca\Datos\bin\Debug\Datos.dll
+C:\Users\camil\source\repos\Biblioteca\Datos\bin\Debug\Datos.pdb
+C:\Users\camil\source\repos\Biblioteca\Datos\bin\Debug\Entity.dll
+C:\Users\camil\source\repos\Biblioteca\Datos\bin\Debug\Entity.pdb
+C:\Users\camil\source\repos\Biblioteca\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\camil\source\repos\Biblioteca\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\camil\source\repos\Biblioteca\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\camil\source\repos\Biblioteca\Datos\obj\Debug\Datos.dll
+C:\Users\camil\source\repos\Biblioteca\Datos\obj\Debug\Datos.pdb

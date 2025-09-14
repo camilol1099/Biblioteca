@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Entity
+{
+    public class Pedido
+    {
+        public int Id { get; set; }
+        public DateTime Fecha { get; set; }
+        public string Estudiante { get; set; }
+        public string NombreLibro { get; set; }
+
+        public Pedido()
+        {
+        }
+        public Pedido(int id, DateTime fecha, string estudiante, string nombreLibro)
+        {
+            Id = id;
+            Fecha = fecha;
+            Estudiante = estudiante;
+            NombreLibro = nombreLibro;
+        }
+    }
+}
